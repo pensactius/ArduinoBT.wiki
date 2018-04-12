@@ -1,10 +1,12 @@
-HC05 - Entrar en modo AT 
+# HC05 - Entrar en modo AT 
 
-## Instrucciones
 
 Realizar las conexiones como en la ilustración:
 
 ![](https://github.com/pensactius/ArduinoBT/blob/master/hc05/ATMode/Sesio-71_bb__2.jpg)
+
+Usando el programa a continuación ya entra en modo AT automáticamente. No hace falta pulsar el botón ni hacer más nada.
+
 ```C++
 #include <SoftwareSerial.h>
 
@@ -30,3 +32,5 @@ void loop()
 
 ```
 
+## NOTA
+Los módulos en PensActius están configurados a *3840bps*. Además, la velocidad del **software serial** ha de coincidir con la velocidad **serial usb**.
