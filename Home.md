@@ -33,4 +33,4 @@ void loop()
 ```
 
 ## NOTA
-Los módulos en PensActius están configurados a *3840bps*. Además, la velocidad del **software serial** ha de coincidir con la velocidad **serial usb**.
+Los módulos en PensActius están configurados a *38400bps*. Además, la velocidad del **software serial** ha de coincidir con la velocidad **serial usb**.
